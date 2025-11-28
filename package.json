@@ -1,0 +1,52 @@
+{
+  "name": "@principal-ade/utcp-panel-event",
+  "version": "0.1.0",
+  "description": "UTCP-compatible tool definitions for panel events - server-safe with no React dependencies",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "license": "MIT",
+  "author": "Principal ADE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/principal-ade/utcp-panel-event.git"
+  },
+  "keywords": [
+    "utcp",
+    "panel",
+    "event",
+    "ai",
+    "tool-calling",
+    "gemini",
+    "openai",
+    "anthropic",
+    "server-safe"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "default": "./dist/index.js"
+    }
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
